@@ -1,0 +1,6 @@
+{
+  "name": "Mobile Shop E-Commerce",
+  "description": "An e-commerce mobile store application with a user shopping portal, reviews, purchase history, and a fully functional admin panel to manage products and manual delivery orders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
